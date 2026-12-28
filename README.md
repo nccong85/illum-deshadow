@@ -1,13 +1,10 @@
 # illum-deshadow
 
+English · [Tiếng Việt](README.vi.md) · [日本語](README.ja.md)
+
 Removes shadows from photos of documents. A small network (about 4.3 M parameters) predicts a 256×256 shading map, and
 the full-resolution page is divided by it. A C++ post-processing chain then whitens the paper and cleans up what is left
 of the shadow. Text is never generated: every stroke comes from the input photo.
-
-![Input, model only, full chain](samples/overview.jpg)
-
-Left to right: input, model only, full chain. The page and its shadows are synthetic (`samples/make_samples.py`).
-The bottom row shows the main weakness: a hard shadow edge leaves a visible line.
 
 ## Demo
 
@@ -113,6 +110,8 @@ not compare these numbers directly with published tables.
 - Code and sample images: [Apache-2.0](LICENSE).
 - Model weights (`.onnx` and `.tflite`): [CC BY-SA 4.0](models/LICENSE). Credit "illum-deshadow by Nguyen Chi Cong" with
   a link to this repository, and share modified weights under the same licence.
+- For a commercial licence without the ShareAlike terms, or help with commercial integration, contact
+  [sales@pbsolutions.io](mailto:sales@pbsolutions.io).
 
 The benchmark datasets are not included and have their own terms.
 
