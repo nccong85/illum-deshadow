@@ -110,7 +110,7 @@ trực tiếp các con số này với bảng đã công bố.
 - Trọng số mô hình (`.onnx` và `.tflite`): [CC BY-SA 4.0](models/LICENSE). Ghi công "illum-deshadow by Nguyen Chi Cong"
   kèm đường dẫn tới repo này, và chia sẻ trọng số đã sửa đổi theo cùng giấy phép.
 - Cần giấy phép thương mại không kèm điều khoản ShareAlike, hoặc hỗ trợ tích hợp cho mục đích thương mại, xin liên hệ
-  [sales@pbsolutions.io](mailto:sales@pbsolutions.io).
+  [nccong85@gmail.com](mailto:nccong85@gmail.com).
 
 Bộ dữ liệu đánh giá không đi kèm repo và có điều khoản riêng.
 

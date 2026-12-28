@@ -95,7 +95,7 @@ SSIM はグレー画像に 11×11 のガウス窓で計算しています。論�
 
 - コードとサンプル画像:[Apache-2.0](LICENSE)
 - モデルの重み(`.onnx` と `.tflite`):[CC BY-SA 4.0](models/LICENSE)。「illum-deshadow by Nguyen Chi Cong」とこのリポジトリへのリンクを表示し、改変した重みは同じライセンスで共有してください。
-- 継承(ShareAlike)条件のない商用ライセンスや、商用での組み込みのご相談は [sales@pbsolutions.io](mailto:sales@pbsolutions.io) までお問い合わせください。
+- 継承(ShareAlike)条件のない商用ライセンスや、商用での組み込みのご相談は [nccong85@gmail.com](mailto:nccong85@gmail.com) までお問い合わせください。
 
 評価用データセットは含まれておらず、それぞれ独自の利用条件があります。
 

@@ -111,7 +111,7 @@ not compare these numbers directly with published tables.
 - Model weights (`.onnx` and `.tflite`): [CC BY-SA 4.0](models/LICENSE). Credit "illum-deshadow by Nguyen Chi Cong" with
   a link to this repository, and share modified weights under the same licence.
 - For a commercial licence without the ShareAlike terms, or help with commercial integration, contact
-  [sales@pbsolutions.io](mailto:sales@pbsolutions.io).
+  [nccong85@gmail.com](mailto:nccong85@gmail.com).
 
 The benchmark datasets are not included and have their own terms.
 

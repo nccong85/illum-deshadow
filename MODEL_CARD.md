@@ -7,7 +7,7 @@
 | Input | `[1, 3, 256, 256]` float32, BGR planes, 0..1. Resize the whole page with area averaging, ignoring aspect ratio |
 | Output | `[1, 3, 256, 256]` float32 shading map, BGR planes |
 | Use | `page / max(upsampled shading, 0.05)` |
-| Licence | Weights: [CC BY-SA 4.0](models/LICENSE). Commercial licence without ShareAlike: [sales@pbsolutions.io](mailto:sales@pbsolutions.io) |
+| Licence | Weights: [CC BY-SA 4.0](models/LICENSE). Commercial licence without ShareAlike: [nccong85@gmail.com](mailto:nccong85@gmail.com) |
 
 The tensor layout above is for the ONNX file. Read the input and output details of the TFLite file from the interpreter.
 
