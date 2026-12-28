@@ -1,0 +1,7 @@
+build/
+models/*.onnx
+models/*.tflite
+benchmark/data/
+benchmark/out/
+__pycache__/
+.DS_Store
